@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ofertas Laborales Bolivia</title>
+
+<!-- Bootstrap -->
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<!-- AOS Animations -->
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: #fff;
+}
+
+/* HEADER */
+.header {
+  text-align:center; 
+  background: linear-gradient(-45deg, #ff7e5f, #feb47b, #ff7e5f, #feb47b);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  color: white;
+  padding: 40px 20px;
+  border-radius:12px; 
+  margin: 20px auto;
+  box-shadow:0 6px 20px rgba(0,0,0,0.5);
+  transition: transform 0.3s;
+}
+.header:hover { transform: scale(1.02); }
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* NAVBAR */
+.navbar-nav .nav-link:hover { color: #ffcc00 !important; }
+
+/* CARD OFERTAS */
+.card-offer {
+  border-radius:15px; 
+  box-shadow:0 6px 25px rgba(0,0,0,0.5); 
+  overflow:hidden; 
+  background:#1a1a1a; 
+  transition: transform 0.3s, box-shadow 0.3s;
+  position: relative;
+}
+.card-offer:hover {
+  transform: translateY(-10px);
+  box-shadow:0 15px 35px rgba(0,0,0,0.7);
+}
+.card-offer img { 
+  border-radius:50%; 
+  object-fit:cover; 
+  transition: transform 0.5s, filter 0.5s;
+}
+.card-offer:hover img {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+.card-offer .overlay {
+  position: absolute;
+  top:0; left:0; width:100%; height:100%;
+  background: rgba(0,0,0,0.3);
+  opacity:0;
+  transition: opacity 0.3s;
+  border-radius:15px;
+}
+.card-offer:hover .overlay { opacity:1; }
+
+/* ACCORDION */
+.accordion-button {
+  background-color:#2c2c2c;
+  color:#fff;
+  font-weight:bold;
+  transition: background 0.3s;
+}
+.accordion-button:hover { background-color:#444; }
+
+/* BOTONES */
+.btn-warning {
+  background: linear-gradient(45deg, #ffb347, #ffcc33, #ffb347, #ffcc33);
+  background-size: 400% 400%;
+  animation: gradientBtn 5s ease infinite;
+  border:none;
+  transition: transform 0.3s;
+}
+.btn-warning:hover { transform: scale(1.05); }
+@keyframes gradientBtn {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* FOOTER */
+footer {
+  text-align:center;
+  padding:25px;
+  background: linear-gradient(90deg,#111,#333);
+  color:#ffcc00; 
+  font-weight:bold;
+  margin-top:30px;
+}
+.social-icons a {
+  color: #ffcc00;
+  margin: 0 10px;
+  font-size: 1.5rem;
+  transition: transform 0.3s, color 0.3s;
+}
+.social-icons a:hover { transform: scale(1.2); color:#fff; }
+
+/* SECCIONES */
+.section-title {
+  text-align:center; 
+  margin-bottom:40px;
+  font-size:2rem; 
+  color:#fff;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+}
+
+/* TESTIMONIOS */
+.testimonial-card {
+  background: #222;
+  padding: 20px;
+  border-radius:15px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.5);
+  transition: transform 0.3s;
+}
+.testimonial-card:hover { transform: translateY(-5px); }
+
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header" data-aos="fade-down">
+  <h2>NUEVAS OFERTAS LABORALES</h2>
+  <p>Explora oportunidades en todo Bolivia</p>
+</div>
+
+<nav class="navbar navbar-expand-lg" style="background: linear-gradient(90deg, #e65c00, #ff9900); box-shadow: 0 4px 8px rgba(0,0,0,0.6); border-radius:10px; margin: 0 20px;">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="proyecto.html" style="color: #111;">OFERTAS LABORALES</a>
+      <button class="navbar-toggler bg-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="proyecto.html" style="color: #111;">INICIO</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="proyectoenlace.html" style="color: #111;">NUEVAS OFERTAS LABORALES</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="proyectoenlace2.html" style="color: #111;">CONTACTO DE OFERTAS</a>
+          </li>
+        </ul>
+
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Buscar" />
+          <button class="btn btn-dark fw-bold" type="submit">Buscar</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+
+<!-- OFERTAS DESTACADAS -->
+<div class="container my-5">
+  <h2 class="section-title" data-aos="fade-up">Ofertas Destacadas</h2>
+  <div class="row justify-content-center g-4">
+    <div class="col-md-4" data-aos="fade-right">
+      <div class="card-offer p-3">
+        <div class="overlay"></div>
+        <div class="text-center">
+          <img src="img/pro1.jpg" alt="Marketing" style="width:180px; height:180px;">
+        </div>
+        <div class="p-3 text-center" style="background: linear-gradient(90deg,#3a3a3a,#555);">
+          <h5>Especialista en Marketing</h5>
+          <p><strong>MarketBol S.A.</strong> — La Paz<br>Redes y estrategias digitales.</p>
+          <button class="btn btn-warning">Postular</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4" data-aos="fade-up">
+      <div class="card-offer p-3">
+        <div class="overlay"></div>
+        <div class="text-center">
+          <img src="img/pro2.jpg" alt="Ingeniero" style="width:180px; height:180px;">
+        </div>
+        <div class="p-3 text-center" style="background: linear-gradient(90deg,#003366,#005599);">
+          <h5>Ingeniero Civil</h5>
+          <p><strong>ConstruBol</strong> — Santa Cruz<br>Supervisión y planificación.</p>
+          <button class="btn btn-warning">Postular</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4" data-aos="fade-left">
+      <div class="card-offer p-3">
+        <div class="overlay"></div>
+        <div class="text-center">
+          <img src="img/pro3.jpg" alt="RRHH" style="width:180px; height:180px;">
+        </div>
+        <div class="p-3 text-center" style="background: linear-gradient(90deg,#6a1b9a,#8e24aa);">
+          <h5>Auxiliar de RRHH</h5>
+          <p><strong>RHBolivia</strong> — La Paz<br>Apoyo en selección de personal.</p>
+          <button class="btn btn-warning">Postular</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ÚLTIMAS OFERTAS -->
+<div class="container my-5" data-aos="fade-up">
+  <h2 class="section-title">Últimas Ofertas</h2>
+  <div class="row g-4">
+    <div class="col-md-3">
+      <div class="card-offer p-2 text-center">
+        <img src="img/pro4.jpg" alt="Asistente Administrativo" style="width:120px; height:120px;">
+        <h6>Asistente Administrativo</h6>
+        <p>OficinaBol — Cochabamba</p>
+        <button class="btn btn-warning btn-sm">Postular</button>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card-offer p-2 text-center">
+        <img src="img/pro5.jpg" alt="Auxiliar de Logística" style="width:120px; height:120px;">
+        <h6>Auxiliar de Logística</h6>
+        <p>LogiBol — Santa Cruz</p>
+        <button class="btn btn-warning btn-sm">Postular</button>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card-offer p-2 text-center">
+        <img src="img/pro6.jpg" alt="Asistente de Laboratorio" style="width:120px; height:120px;">
+        <h6>Asistente de Laboratorio</h6>
+        <p>LabBol — La Paz</p>
+        <button class="btn btn-warning btn-sm">Postular</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CÓMO POSTULAR -->
+<div class="container my-5" data-aos="fade-up">
+  <h2 class="section-title">Cómo Postular</h2>
+  <div class="row text-center">
+    <div class="col-md-4 mb-3">
+      <i class="fa-solid fa-file-lines fa-3x mb-2"></i>
+      <h5>1. Prepara tu CV</h5>
+      <p>Actualiza tus datos y experiencia laboral.</p>
+    </div>
+    <div class="col-md-4 mb-3">
+      <i class="fa-solid fa-envelope-open-text fa-3x mb-2"></i>
+      <h5>2. Envía tu solicitud</h5>
+      <p>Completa el formulario o envía un correo a la empresa.</p>
+    </div>
+    <div class="col-md-4 mb-3">
+      <i class="fa-solid fa-handshake fa-3x mb-2"></i>
+      <h5>3. Entrevista y seguimiento</h5>
+      <p>Prepárate y realiza seguimiento de tu postulación.</p>
+    </div>
+  </div>
+</div>
+
+<!-- BENEFICIOS -->
+<div class="container my-5" data-aos="fade-up">
+  <h2 class="section-title">Por qué elegirnos</h2>
+  <div class="row text-center">
+    <div class="col-md-4 mb-3">
+      <i class="fa-solid fa-clock fa-3x mb-2"></i>
+      <h5>Actualización diaria</h5>
+      <p>Ofertas siempre nuevas y confiables.</p>
+    </div>
+    <div class="col-md-4 mb-3">
+      <i class="fa-solid fa-thumbs-up fa-3x mb-2"></i>
+      <h5>Confianza</h5>
+      <p>Portal seguro y fácil de usar.</p>
+    </div>
+    <div class="col-md-4 mb-3">
+      <i class="fa-solid fa-people-group fa-3x mb-2"></i>
+      <h5>Red de empresas</h5>
+      <p>Accede a oportunidades en todo Bolivia.</p>
+    </div>
+  </div>
+</div>
+
+<!-- TESTIMONIOS -->
+<div class="container my-5" data-aos="fade-up">
+  <h2 class="section-title">Testimonios</h2>
+  <div class="row g-4 justify-content-center">
+    <div class="col-md-4">
+      <div class="testimonial-card p-3 text-center">
+        <p>"Gracias a este portal encontré trabajo en mi área en solo dos semanas."</p>
+        <strong>- Ana P.</strong>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="testimonial-card p-3 text-center">
+        <p>"Las ofertas son actualizadas y confiables, excelente servicio."</p>
+        <strong>- Jorge M.</strong>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  Síguenos en nuestras redes:
+  <div class="social-icons mt-2 mb-2">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-twitter"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+  © 2025 Ofertas Laborales Bolivia — Todos los derechos reservados
+</footer>
+
+<!-- SCRIPTS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 1200, once:true });
+</script>
+
+</body>
+</html>

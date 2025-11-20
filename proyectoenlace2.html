@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto y Portal — Ofertas Laborales Bolivia</title>
+
+<!-- Bootstrap -->
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+body {
+  background: linear-gradient(135deg, #1c1c1c, #2b2b2b);
+  color: #fff;
+  font-family: 'Arial', sans-serif;
+}
+.navbar-nav .nav-link:hover { color: #ffcc00 !important; }
+.section-title {
+  text-align:center; 
+  margin-bottom:40px;
+  font-size:2rem; 
+  color:#ffcc00;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+}
+.contact-card, .form-card {
+  background: #222;
+  padding: 25px;
+  border-radius:15px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.5);
+  margin-bottom:30px;
+  transition: transform 0.3s;
+}
+.contact-card:hover, .form-card:hover { transform: translateY(-5px); }
+.btn-warning {
+  background: linear-gradient(90deg, #ffb347, #ffcc33);
+  border:none;
+  transition: transform 0.3s;
+}
+.btn-warning:hover { transform: scale(1.05); }
+.social-icons a {
+  color: #fff;
+  font-size: 1.5rem;
+  margin: 0 10px;
+  transition: color 0.3s;
+}
+.social-icons a:hover { color: #ffcc00; }
+iframe { border-radius:15px; }
+.counter { font-size: 1.2rem; font-weight:bold; color:#ffcc00; margin-top:10px; text-align:center; }
+</style>
+</head>
+
+<body>
+
+
+      <!-- Buscador -->
+      <form class="d-flex" role="search" onsubmit="buscarOferta(event)">
+        <input class="form-control me-2" type="search" id="buscador" placeholder="Buscar oferta...">
+        <button class="btn btn-warning" type="submit">Buscar</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- ENCABEZADO CONTACTO -->
+<div class="header text-center" data-aos="fade-down" style="background: linear-gradient(90deg, #ff7e5f, #feb47b); margin:0 20px 40px 20px; padding:30px; border-radius:15px;">
+  <h2>Contacto y Portal de Ofertas</h2>
+  <p>Envía tu postulación, consulta nuestras ofertas y contáctanos directamente</p>
+</div>
+<nav class="navbar navbar-expand-lg" style="background: linear-gradient(90deg, #e65c00, #ff9900); box-shadow: 0 4px 8px rgba(0,0,0,0.6); border-radius:10px; margin: 0 20px;">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="proyecto.html" style="color: #111;">OFERTAS LABORALES</a>
+      <button class="navbar-toggler bg-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="proyecto.html" style="color: #111;">INICIO</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="proyectoenlace.html" style="color: #111;">NUEVAS OFERTAS LABORALES</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="proyectoenlace2.html" style="color: #111;">CONTACTO DE OFERTAS</a>
+          </li>
+        </ul>
+
+             </div>
+    </div>
+  </nav>
+
+
+<!-- SECCIÓN INFORMACIÓN DE CONTACTO -->
+<div class="container" data-aos="fade-up">
+  <h2 class="section-title">Información de Contacto</h2>
+  <div class="row g-4 justify-content-center">
+    <div class="col-md-4 contact-card text-center">
+      <i class="fa-solid fa-phone fa-2x mb-2"></i>
+      <h5>Teléfono</h5>
+      <p>+591 700-12345</p>
+      <a href="https://wa.me/59170012345" class="btn btn-warning mt-2">WhatsApp</a>
+    </div>
+    <div class="col-md-4 contact-card text-center">
+      <i class="fa-solid fa-envelope fa-2x mb-2"></i>
+      <h5>Correo Electrónico</h5>
+      <p>contacto@ofertasbolivia.com</p>
+      <a href="mailto:contacto@ofertasbolivia.com" class="btn btn-warning mt-2">Enviar correo</a>
+    </div>
+    <div class="col-md-4 contact-card text-center">
+      <i class="fa-solid fa-location-dot fa-2x mb-2"></i>
+      <h5>Dirección</h5>
+      <p>Calle Principal 123, La Paz, Bolivia</p>
+    </div>
+  </div>
+</div>
+
+<!-- FORMULARIO DE POSTULACIÓN -->
+<div class="container my-5" data-aos="fade-up">
+  <h2 class="section-title">Formulario de Postulación</h2>
+  <div class="row justify-content-center">
+    <div class="col-md-8 form-card">
+      <form>
+        <div class="mb-3">
+          <label for="nombre" class="form-label">Nombre completo</label>
+          <input type="text" class="form-control" id="nombre" placeholder="Tu nombre completo">
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Correo electrónico</label>
+          <input type="email" class="form-control" id="email" placeholder="tuemail@ejemplo.com">
+        </div>
+        <div class="mb-3">
+          <label for="telefono" class="form-label">Teléfono</label>
+          <input type="text" class="form-control" id="telefono" placeholder="+591 7XX XXX XXX">
+        </div>
+        <div class="mb-3">
+          <label for="mensaje" class="form-label">Mensaje o solicitud</label>
+          <textarea class="form-control" id="mensaje" rows="4" placeholder="Escribe tu mensaje o postulación"></textarea>
+        </div>
+        <button type="submit" class="btn btn-warning w-100">Enviar Postulación</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- MAPA DE UBICACIÓN -->
+<div class="container my-5" data-aos="fade-up">
+  <h2 class="section-title">Nuestra Ubicación</h2>
+  <div class="row justify-content-center">
+    <div class="col-md-10">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3793.258835484673!2d-68.136674!3d-16.500000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTbCsDI5JzAwLjAiUyA2OMKwMDgnMDAuMCJX!5e0!3m2!1ses!2sbo!4v1699999999999!5m2!1ses!2sbo" 
+        width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </div>
+</div>
+
+<!-- TESTIMONIOS ADICIONALES -->
+<div class="container my-5" data-aos="fade-up">
+  <h2 class="section-title">Qué dicen nuestros postulantes</h2>
+  <div class="row g-4 justify-content-center">
+    <div class="col-md-4 contact-card text-center">
+      <p>"Gracias a este portal encontré mi trabajo ideal rápidamente."</p>
+      <strong>- Carla M.</strong>
+    </div>
+    <div class="col-md-4 contact-card text-center">
+      <p>"El proceso de postulación es sencillo y rápido, muy recomendable."</p>
+      <strong>- Juan R.</strong>
+    </div>
+    <div class="col-md-4 contact-card text-center">
+      <p>"Excelente atención y ofertas actualizadas constantemente."</p>
+      <strong>- Luis P.</strong>
+    </div>
+  </div>
+</div>
+
+<!-- CONTADOR DE VISITAS -->
+<div class="counter" id="visitas">
+  Contador de visitas: <span id="contador">0</span>
+</div>
+
+<!-- FOOTER -->
+<footer class="mt-5 text-center" style="padding:20px; background:#111;">
+  <p>Síguenos en nuestras redes:</p>
+  <div class="social-icons mt-2 mb-2">
+    <a href="https://wa.me/59170012345" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+  <p>© 2025 Ofertas Laborales Bolivia — Todos los derechos reservados</p>
+</footer>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init({ duration: 1200, once:true });
+
+// Contador de visitas simple
+let visitas = localStorage.getItem('visitas') || 0;
+visitas++;
+localStorage.setItem('visitas', visitas);
+document.getElementById('contador').innerText = visitas;
+
+// Buscador de ofertas (ejemplo simple)
+function buscarOferta(event) {
+  event.preventDefault();
+  const termino = document.getElementById('buscador').value.toLowerCase();
+  alert("Buscando ofertas que contengan: " + termino);
+}
+</script>
+
+</body>
+</html>
